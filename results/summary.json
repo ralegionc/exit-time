@@ -1,0 +1,175 @@
+{
+  "towns": 366,
+  "towns_mainland": 365,
+  "islands_excluded": [
+    "Avalon"
+  ],
+  "t90": {
+    "H1": {
+      "spearman_lane_ratio": 0.7022297503239276,
+      "top30_overlap_lane_ratio": 0.4666666666666667,
+      "spearman_road_ratio": 0.73295493714201,
+      "top30_overlap_road_ratio": 0.4666666666666667,
+      "spearman_major_lane_ratio": 0.7008972562421503,
+      "top30_overlap_major_lane_ratio": 0.5,
+      "spearman_vehicles_only": 0.7548997465775777,
+      "top30_overlap_vehicles_only": 0.26666666666666666,
+      "supported": true
+    },
+    "H3": {
+      "share_rise_over_50pct": 0.15616438356164383,
+      "share_any_stranded": 0.3643835616438356,
+      "share_fragile": 0.4684931506849315,
+      "towns_3plus_all_exits": 361,
+      "share_fragile_among_3plus_all_exits": 0.4626038781163435,
+      "towns_3plus_public_exits": 356,
+      "share_fragile_among_3plus_public_exits": 0.4550561797752809,
+      "supported": false
+    },
+    "descriptive": {
+      "over_1h_open": 42,
+      "over_2h_open": 6,
+      "over_4h_open": 0,
+      "over_1h_n1": 64,
+      "over_2h_n1": 14,
+      "over_4h_n1": 3,
+      "median_open_min": 23.0,
+      "p90_open_min": 62.60000000000002,
+      "max_open_min": 169.0,
+      "slowest": "Los Osos"
+    }
+  },
+  "t100": {
+    "H1": {
+      "spearman_lane_ratio": 0.683008887383372,
+      "top30_overlap_lane_ratio": 0.4,
+      "spearman_road_ratio": 0.716494979667628,
+      "top30_overlap_road_ratio": 0.4666666666666667,
+      "spearman_major_lane_ratio": 0.6817738794300143,
+      "top30_overlap_major_lane_ratio": 0.43333333333333335,
+      "spearman_vehicles_only": 0.792435036819127,
+      "top30_overlap_vehicles_only": 0.4666666666666667,
+      "supported": true
+    },
+    "H3": {
+      "share_rise_over_50pct": 0.16164383561643836,
+      "share_any_stranded": 0.3643835616438356,
+      "share_fragile": 0.4712328767123288,
+      "towns_3plus_all_exits": 361,
+      "share_fragile_among_3plus_all_exits": 0.46537396121883656,
+      "towns_3plus_public_exits": 356,
+      "share_fragile_among_3plus_public_exits": 0.45786516853932585,
+      "supported": false
+    },
+    "descriptive": {
+      "over_1h_open": 62,
+      "over_2h_open": 10,
+      "over_4h_open": 0,
+      "over_1h_n1": 87,
+      "over_2h_n1": 22,
+      "over_4h_n1": 3,
+      "median_open_min": 28.0,
+      "p90_open_min": 78.60000000000002,
+      "max_open_min": 188.0,
+      "slowest": "Los Osos"
+    }
+  },
+  "H2": {
+    "towns_with_bottleneck": 349,
+    "towns_travel_time_only": 16,
+    "share_towns_exit_minority": 0.8166189111747851,
+    "mean_exit_share": 0.2059041063356661,
+    "mean_inside_share": 0.6755960809844992,
+    "mean_downstream_share": 0.11849981267983466,
+    "supported": true
+  },
+  "stranding": {
+    "towns_with_stranded_homes": 133,
+    "towns_over_5pct_stranded": 32,
+    "vehicles_stranded_total": 10487.5,
+    "people_in_study": 2473117
+  },
+  "sensitivity": [
+    {
+      "scenario": "base",
+      "median_t90_min": 23.0,
+      "towns_over_1h": 42,
+      "spearman_with_base": 1.0,
+      "top30_overlap_with_base": 1.0,
+      "h1_spearman_ratio": 0.701,
+      "h1_top30_overlap": 0.5
+    },
+    {
+      "scenario": "veh1.0",
+      "median_t90_min": 17.0,
+      "towns_over_1h": 13,
+      "spearman_with_base": 0.988,
+      "top30_overlap_with_base": 1.0,
+      "h1_spearman_ratio": 0.687,
+      "h1_top30_overlap": 0.5
+    },
+    {
+      "scenario": "veh2.0",
+      "median_t90_min": 31.0,
+      "towns_over_1h": 73,
+      "spearman_with_base": 0.992,
+      "top30_overlap_with_base": 1.0,
+      "h1_spearman_ratio": 0.709,
+      "h1_top30_overlap": 0.5
+    },
+    {
+      "scenario": "cap0.75",
+      "median_t90_min": 31.0,
+      "towns_over_1h": 73,
+      "spearman_with_base": 0.992,
+      "top30_overlap_with_base": 0.967,
+      "h1_spearman_ratio": 0.709,
+      "h1_top30_overlap": 0.533
+    },
+    {
+      "scenario": "cap1.25",
+      "median_t90_min": 20.0,
+      "towns_over_1h": 23,
+      "spearman_with_base": 0.991,
+      "top30_overlap_with_base": 1.0,
+      "h1_spearman_ratio": 0.695,
+      "h1_top30_overlap": 0.5
+    },
+    {
+      "scenario": "buffer1km",
+      "median_t90_min": 22.0,
+      "towns_over_1h": 35,
+      "spearman_with_base": 0.987,
+      "top30_overlap_with_base": 0.933,
+      "h1_spearman_ratio": 0.709,
+      "h1_top30_overlap": 0.533
+    },
+    {
+      "scenario": "buffer5km",
+      "median_t90_min": 27.0,
+      "towns_over_1h": 47,
+      "spearman_with_base": 0.978,
+      "top30_overlap_with_base": 0.9,
+      "h1_spearman_ratio": 0.698,
+      "h1_top30_overlap": 0.467
+    },
+    {
+      "scenario": "all_housing",
+      "median_t90_min": 27.0,
+      "towns_over_1h": 62,
+      "spearman_with_base": 0.947,
+      "top30_overlap_with_base": 0.767,
+      "h1_spearman_ratio": 0.659,
+      "h1_top30_overlap": 0.4
+    },
+    {
+      "scenario": "depart60",
+      "median_t90_min": 57.0,
+      "towns_over_1h": 65,
+      "spearman_with_base": 0.414,
+      "top30_overlap_with_base": 1.0,
+      "h1_spearman_ratio": 0.179,
+      "h1_top30_overlap": 0.5
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+numpy
+pandas
+pyarrow
+geopandas
+shapely>=2
+pyogrio
+pyproj
+scipy
+networkx
+ortools>=9.10
+matplotlib
+folium
+openpyxl
+pytest

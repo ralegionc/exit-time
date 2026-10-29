@@ -1,0 +1,8 @@
+data/raw/
+data/derived/
+data/tmp/
+.venv/
+__pycache__/
+*.pyc
+results/raw/base_buggy_closures.jsonl
+results/*.log
